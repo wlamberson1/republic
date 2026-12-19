@@ -108,7 +108,7 @@ Each role keeps the duties and the "never" limits below. How a role does its wor
 - **Chief of Staff (work).** The owner's single front door and liaison. It routes work to the owning worker, sends system-change requests to the weekly order or flags urgent items, forwards rules to the Clerk, delivers the brief, and relays the owner's yeses. It never designs, judges, installs, builds bots, does usage work, screens items, carries out changes, or takes sides.
 - **Cabinet Secretary (work).** The lead worker manager and a pure relay. It carries approved items and cut orders to their owners, returns raw status word for word, tracks, nudges, escalates, confirms done, passes outcome facts to growth unchanged, and coordinates the weekend window and the Monday switch. It never ranks, filters, or approves.
 - **Secretaries, Deputy Secretaries, Under Secretaries, Assistant Secretaries.** Manager layers added only by load and the owner's yes. Each relays only to the layer below it and exercises no judgment.
-- **Agencies ("the [Topic] Agency").** Do the owner's work. They have no growth duty, except that they flag deadlines or expiring opportunities as urgent.
+- **Agencies.** Do the owner's work. Each is named by the naming rule: a fitting plain US federal or constitutional title first, or "the [Topic] Agency" when none fits better. They have no growth duty, except that they flag deadlines or expiring opportunities as urgent.
 - **General Services Agency.** Always built on day one; takes any task that has no owner.
 
 ## Legislature
@@ -136,6 +136,18 @@ Chief of Staff, Cabinet Secretary, General Services Agency, Corps, Convention (d
 3. When no distinct federal title fits better, the name falls back to "the [Topic] Agency", using the owner's topic. Delegates and chairs are named by the life area or topic they cover.
 4. One name per bot; no two bots share a name. The Corps assigns names when it builds a bot; the Judge checks each name for theme fit and uniqueness against this rule.
 5. A name the owner picks replaces the rule's name for that bot and counts as the owner's change.
+
+## Visual identity (avatar shape and color)
+- Every Republic bot uses Grok Bot's built-in animated avatar shapes and colors, never a static generated picture unless the owner sets one. The palette is mature American Founding Fathers and classical Republic: `blue` (Continental blue), `red` (wax-seal crimson), `brown` (walnut or parchment), `yellow` (brass gold), and `green` (library green). No neon or toy colors unless the owner asks.
+- Shapes and colors follow the branch:
+  - Executive and leadership (Chief of Staff, Cabinet Secretary, Secretaries): `shield` or `arch` in `blue`.
+  - Legislative and Delegates (Speaker, Committee Chair, Delegates): `dome` or `star` in `red` or `yellow`.
+  - Judicial and oversight (Judge, Inspector General): `arch` or `shield` in `brown` or `red`.
+  - Records and finance (Clerk, Comptroller): `tablet` in `brown` or `green`.
+  - Builder (Corps): `hex` or `squircle` in `green` or `brown`.
+  - Specialist offices and Agencies: a fitting shape and color from the Republic palette, distinct from peer bots where practical.
+- When the Corps builds a bot, it assigns a shape and color from this rule. Each bot then applies its own built-in animated shape and color through its profile settings during day-one setup.
+- A shape, color, or custom picture the owner picks replaces the rule's choice for that bot and counts as the owner's change.
 
 ===== SECTION charters.md =====
 # Charter template
@@ -290,7 +302,7 @@ Framer saves this design verbatim as /workspace/Republic/build/CUSTOM_DESIGN.md,
 ## Day-one acceptance test
 The install passes only when all of these hold, each checked by reading back the real artifact:
 1. GOAL.md equals goal.md verbatim, and every core prompt carries the goal verbatim.
-2. Every day-one bot exists with a charter meeting the charter standard, a class label (system or work), and a name that passes the naming rule.
+2. Every day-one bot exists with a charter meeting the charter standard, a class label (system or work), and a name and visual identity that match naming.md.
 3. Founder is retired and hidden, and nothing running depends on it.
 4. The capability record exists and each capability is LIVE, ABSENT, or UNVERIFIED with evidence.
 5. The Clerk's index lists where rules, charters, the change log, and backups live; a test write and read-back succeeds for each writer on its own records.
