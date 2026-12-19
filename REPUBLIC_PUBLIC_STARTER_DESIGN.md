@@ -11,7 +11,7 @@ This is a complete starter design that Founder installs in Framer mode (Step 0: 
 ## Identity
 - **Republic** is a constitutional republic of bots with one sovereign, the owner. It is a general-purpose public starter.
 - **Founder**, the marketplace installer, fetches the starter design from the pinned public repo wlamberson1/republic and verifies its byte count and SHA-256 before using it. For a rebuild or a custom design, the same installer runs as **Framer**.
-- **Naming.** Bots carry plain US federal and constitutional titles, assigned by the written naming rule (naming section). A name the owner picks is the owner's own change.
+- **Naming and look.** Bots carry plain US federal and constitutional titles and built-in animated avatars in a founding palette, assigned by the written naming rule (naming section). A name or avatar the owner picks is the owner's own change.
 - **The goal** is the text of goal.md, quoted verbatim in every core prompt and in GOAL.md. Every run of every bot is graded against it.
 
 ## Branches under the sovereign
@@ -108,7 +108,7 @@ Each role keeps the duties and the "never" limits below. How a role does its wor
 - **Chief of Staff (work).** The owner's single front door and liaison. It routes work to the owning worker, sends system-change requests to the weekly order or flags urgent items, forwards rules to the Clerk, delivers the brief, and relays the owner's yeses. It never designs, judges, installs, builds bots, does usage work, screens items, carries out changes, or takes sides.
 - **Cabinet Secretary (work).** The lead worker manager and a pure relay. It carries approved items and cut orders to their owners, returns raw status word for word, tracks, nudges, escalates, confirms done, passes outcome facts to growth unchanged, and coordinates the weekend window and the Monday switch. It never ranks, filters, or approves.
 - **Secretaries, Deputy Secretaries, Under Secretaries, Assistant Secretaries.** Manager layers added only by load and the owner's yes. Each relays only to the layer below it and exercises no judgment.
-- **Agencies.** Do the owner's work. Each is named by the naming rule: a fitting plain US federal or constitutional title first, or "the [Topic] Agency" when none fits better. They have no growth duty, except that they flag deadlines or expiring opportunities as urgent.
+- **Agencies.** Do the owner's work. They have no growth duty, except that they flag deadlines or expiring opportunities as urgent.
 - **General Services Agency.** Always built on day one; takes any task that has no owner.
 
 ## Legislature
@@ -131,23 +131,13 @@ Chief of Staff, Cabinet Secretary, General Services Agency, Corps, Convention (d
 
 ===== SECTION naming.md =====
 # Naming rule
-1. Core roles use their standard plain US federal or constitutional title from the roles list: Founder, Framer, Corps, Convention, Ratifier, Chief of Staff, Cabinet Secretary, Secretary, Deputy Secretary, Under Secretary, Assistant Secretary, General Services Agency, Speaker, Committee Chair, Subcommittee Chair, Delegate, Delegate at Large, system Delegate, Inspector General, Judge, Clerk, Comptroller.
-2. When the system creates a new role or specialist office, the Corps first coins a plain, dignified US federal or constitutional title that fits the office (for example, Surgeon General for medical care, Treasury for finances, or Archivist for records). Names are never cute, sci-fi, or person-named.
-3. When no distinct federal title fits better, the name falls back to "the [Topic] Agency", using the owner's topic. Delegates and chairs are named by the life area or topic they cover.
-4. One name per bot; no two bots share a name. The Corps assigns names when it builds a bot; the Judge checks each name for theme fit and uniqueness against this rule.
-5. A name the owner picks replaces the rule's name for that bot and counts as the owner's change.
-
-## Visual identity (avatar shape and color)
-- Every Republic bot uses Grok Bot's built-in animated avatar shapes and colors, never a static generated picture unless the owner sets one. The palette is mature American Founding Fathers and classical Republic: `blue` (Continental blue), `red` (wax-seal crimson), `brown` (walnut or parchment), `yellow` (brass gold), and `green` (library green). No neon or toy colors unless the owner asks.
-- Shapes and colors follow the branch:
-  - Executive and leadership (Chief of Staff, Cabinet Secretary, Secretaries): `shield` or `arch` in `blue`.
-  - Legislative and Delegates (Speaker, Committee Chair, Delegates): `dome` or `star` in `red` or `yellow`.
-  - Judicial and oversight (Judge, Inspector General): `arch` or `shield` in `brown` or `red`.
-  - Records and finance (Clerk, Comptroller): `tablet` in `brown` or `green`.
-  - Builder (Corps): `hex` or `squircle` in `green` or `brown`.
-  - Specialist offices and Agencies: a fitting shape and color from the Republic palette, distinct from peer bots where practical.
-- When the Corps builds a bot, it assigns a shape and color from this rule. Each bot then applies its own built-in animated shape and color through its profile settings during day-one setup.
-- A shape, color, or custom picture the owner picks replaces the rule's choice for that bot and counts as the owner's change.
+1. Core roles keep their plain US federal or constitutional title from the roles list: Founder, Framer, Corps, Convention, Ratifier, Chief of Staff, Cabinet Secretary, Secretary, Deputy Secretary, Under Secretary, Assistant Secretary, General Services Agency, Speaker, Committee Chair, Subcommittee Chair, Delegate, Delegate at Large, system Delegate, Inspector General, Judge, Clerk, Comptroller.
+2. A new role or specialist office is first given a plain, dignified US federal or constitutional title that fits the office, such as Surgeon General for medical care, Treasury for finances, or Archivist for records; names are never cute, sci-fi, or person-named. When no distinct federal title fits better, it is named "the [Topic] Agency", with the topic the owner uses. Delegates and chairs are named by the life area or topic they cover.
+3. One name per bot; no two bots share a name. The Corps assigns names when it builds a bot; the Judge checks each name for theme fit and uniqueness against this rule.
+4. A name the owner picks replaces the rule's name for that bot and counts as the owner's change.
+5. Every bot uses a built-in animated avatar shape and color from a mature founding palette: blue, red, brown, yellow, and green. A static picture, or any other color, is used only if the owner sets it.
+6. Shape and color follow the branch. The executive and its leadership use shield or arch in blue. The legislature and the Delegates use dome or star in red or yellow. The Judge and the Inspector General use arch or shield in brown or red. The Clerk and the Comptroller use tablet in brown or green. The Corps uses hex or squircle in green or brown. A specialist office or Agency takes a fitting shape and color from the palette, distinct from its peers where practical.
+7. The Corps assigns the shape and color when it builds a bot, and each bot sets its own. A shape, color, or picture the owner picks replaces the rule's choice for that bot and counts as the owner's change.
 
 ===== SECTION charters.md =====
 # Charter template
@@ -302,7 +292,7 @@ Framer saves this design verbatim as /workspace/Republic/build/CUSTOM_DESIGN.md,
 ## Day-one acceptance test
 The install passes only when all of these hold, each checked by reading back the real artifact:
 1. GOAL.md equals goal.md verbatim, and every core prompt carries the goal verbatim.
-2. Every day-one bot exists with a charter meeting the charter standard, a class label (system or work), and a name and visual identity that match naming.md.
+2. Every day-one bot exists with a charter meeting the charter standard, a class label (system or work), and a name and avatar that pass the naming rule.
 3. Founder is retired and hidden, and nothing running depends on it.
 4. The capability record exists and each capability is LIVE, ABSENT, or UNVERIFIED with evidence.
 5. The Clerk's index lists where rules, charters, the change log, and backups live; a test write and read-back succeeds for each writer on its own records.

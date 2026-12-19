@@ -4,7 +4,7 @@ Republic is a constitutional multi-agent starter design for Grok Bot. It sets up
 
 This design is installed by **Founder**.
 
-- `REPUBLIC_PUBLIC_STARTER_DESIGN.md` — the complete starter design (44676 bytes, SHA-256 `b3145c3fb27f83fdb0288a93f983ada2a1307d32aa2f07a130fdd9e743107450`)
+- `REPUBLIC_PUBLIC_STARTER_DESIGN.md` — the complete starter design (44051 bytes, SHA-256 `564c39f20547ce956b5bbc45995c69939670689f91e1ba4be42193985ccb920e`)
 - `verify_design.py` — checks a design file against the Founder/Framer custom starter design contract
 - `SHA256SUMS` — checksums for the files in this repo
 
@@ -12,7 +12,7 @@ This design is installed by **Founder**.
 
 1. Install **Founder** from the Grok Bot Marketplace and open it.
 2. At Step 0, choose the default Republic starter design. Founder fetches this design from the pinned commit of `wlamberson1/republic` and checks its byte count and SHA-256 before using it.
-3. To install a local copy instead, choose your own custom design (Framer) at Step 0 and supply the path to `REPUBLIC_PUBLIC_STARTER_DESIGN.md`. After Step 1, check that `CUSTOM-DESIGN-SHA256` in `/workspace/Republic/build/SETUP-LOG.md` equals `b3145c3fb27f83fdb0288a93f983ada2a1307d32aa2f07a130fdd9e743107450`.
+3. To install a local copy instead, choose your own custom design (Framer) at Step 0 and supply the path to `REPUBLIC_PUBLIC_STARTER_DESIGN.md`. After Step 1, check that `CUSTOM-DESIGN-SHA256` in `/workspace/Republic/build/SETUP-LOG.md` equals `564c39f20547ce956b5bbc45995c69939670689f91e1ba4be42193985ccb920e`.
 
 ## Verify
 
