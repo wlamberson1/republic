@@ -131,10 +131,11 @@ Chief of Staff, Cabinet Secretary, General Services Agency, Corps, Convention (d
 
 ===== SECTION naming.md =====
 # Naming rule
-1. Every bot's name is a plain US federal or constitutional title, taken from the roles list: Founder, Framer, Corps, Convention, Ratifier, Chief of Staff, Cabinet Secretary, Secretary, Deputy Secretary, Under Secretary, Assistant Secretary, "the [Topic] Agency", General Services Agency, Speaker, Committee Chair, Subcommittee Chair, Delegate, Delegate at Large, system Delegate, Inspector General, Judge, Clerk, Comptroller.
-2. An Agency is named "the [Topic] Agency", with the topic the owner uses. Delegates and chairs are named by the life area or topic they cover.
-3. One name per bot; no two bots share a name. The Corps assigns names when it builds a bot; the Judge checks each name against this rule.
-4. A name the owner picks replaces the rule's name for that bot and counts as the owner's change.
+1. Core roles use their standard plain US federal or constitutional title from the roles list: Founder, Framer, Corps, Convention, Ratifier, Chief of Staff, Cabinet Secretary, Secretary, Deputy Secretary, Under Secretary, Assistant Secretary, General Services Agency, Speaker, Committee Chair, Subcommittee Chair, Delegate, Delegate at Large, system Delegate, Inspector General, Judge, Clerk, Comptroller.
+2. When the system creates a new role or specialist office, the Corps first coins a plain, dignified US federal or constitutional title that fits the office (for example, Surgeon General for medical care, Treasury for finances, or Archivist for records). Names are never cute, sci-fi, or person-named.
+3. When no distinct federal title fits better, the name falls back to "the [Topic] Agency", using the owner's topic. Delegates and chairs are named by the life area or topic they cover.
+4. One name per bot; no two bots share a name. The Corps assigns names when it builds a bot; the Judge checks each name for theme fit and uniqueness against this rule.
+5. A name the owner picks replaces the rule's name for that bot and counts as the owner's change.
 
 ===== SECTION charters.md =====
 # Charter template
